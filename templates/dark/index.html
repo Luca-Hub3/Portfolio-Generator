@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{name}} - Dark Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="hero">
+  <div class="hero-content">
+    <img src="{{avatar}}" alt="{{name}}" class="avatar">
+    <div class="intro">
+      <h1>{{name}}</h1>
+      <p class="bio">{{bio}}</p>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="skills">
+    <h2><span class="accent-text">/</span> Competenze</h2>
+    <div class="skill-list">
+      {{skills}}
+    </div>
+  </section>
+
+  <section class="projects">
+    <h2><span class="accent-text">/</span> Progetti</h2>
+    <div class="project-grid">
+      {{projects}}
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2><span class="accent-text">/</span> Contatti</h2>
+    <div class="contact-grid">
+      <a href="mailto:{{email}}" class="contact-card">
+        <span class="icon">✉</span>
+        <span class="label">Email</span>
+        <span class="value">{{email}}</span>
+      </a>
+      <a href="https://www.linkedin.com/in/{{linkedin}}" target="_blank" class="contact-card">
+        <span class="icon">💼</span>
+        <span class="label">LinkedIn</span>
+        <span class="value">@{{linkedin}}</span>
+      </a>
+      <a href="https://github.com/{{github}}" target="_blank" class="contact-card">
+        <span class="icon">💻</span>
+        <span class="label">GitHub</span>
+        <span class="value">@{{github}}</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 {{name}} <span class="separator">•</span> Crafted with passion</p>
+</footer>
+
+</body>
+</html>

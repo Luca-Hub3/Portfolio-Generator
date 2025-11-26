@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{name}} - Academic Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <div class="header-content">
+      <img src="{{avatar}}" alt="{{name}}" class="avatar">
+      <div class="header-info">
+        <h1>{{name}}</h1>
+        <p class="title">{{bio}}</p>
+        <div class="contact-info">
+          <a href="mailto:{{email}}" class="contact-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            {{email}}
+          </a>
+          <a href="https://www.linkedin.com/in/{{linkedin}}" target="_blank" class="contact-link">LinkedIn</a>
+          <a href="https://github.com/{{github}}" target="_blank" class="contact-link">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav">
+  <div class="container">
+    <ul class="nav-links">
+      <li><a href="#skills">Competenze</a></li>
+      <li><a href="#projects">Ricerca & Progetti</a></li>
+      <li><a href="#contact">Contatti</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="container">
+  <section id="skills" class="section">
+    <h2 class="section-title">Competenze & Aree di Interesse</h2>
+    <div class="divider"></div>
+    <div class="skill-grid">
+      {{skills}}
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2 class="section-title">Ricerca & Progetti</h2>
+    <div class="divider"></div>
+    <div class="project-list">
+      {{projects}}
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2 class="section-title">Contatti & Collaborazioni</h2>
+    <div class="divider"></div>
+    <p class="contact-description">
+      Sono sempre interessato a collaborazioni di ricerca, opportunità accademiche e progetti innovativi. 
+      Non esitare a contattarmi per discutere di potenziali sinergie.
+    </p>
+    <div class="contact-methods">
+      <div class="method">
+        <h3>Email</h3>
+        <a href="mailto:{{email}}">{{email}}</a>
+      </div>
+      <div class="method">
+        <h3>LinkedIn</h3>
+        <a href="https://www.linkedin.com/in/{{linkedin}}" target="_blank">linkedin.com/in/{{linkedin}}</a>
+      </div>
+      <div class="method">
+        <h3>GitHub</h3>
+        <a href="https://github.com/{{github}}" target="_blank">github.com/{{github}}</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2025 {{name}}. Ultimo aggiornamento: Gennaio 2025</p>
+  </div>
+</footer>
+
+</body>
+</html>

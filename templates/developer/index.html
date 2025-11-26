@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{name}} - Developer Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="terminal-nav">
+  <div class="nav-content">
+    <span class="prompt">{{name}}@portfolio:~$</span>
+    <span class="cursor">_</span>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-buttons">
+          <span class="btn red"></span>
+          <span class="btn yellow"></span>
+          <span class="btn green"></span>
+        </div>
+        <span class="terminal-title">about.sh</span>
+      </div>
+      <div class="terminal-body">
+        <div class="profile-section">
+          <img src="{{avatar}}" alt="{{name}}" class="avatar">
+          <div class="profile-info">
+            <p class="terminal-line"><span class="cmd">$ whoami</span></p>
+            <p class="terminal-output">{{name}}</p>
+            <p class="terminal-line"><span class="cmd">$ cat bio.txt</span></p>
+            <p class="terminal-output">{{bio}}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="skills">
+    <div class="section-title">
+      <span class="cmd-prompt">$</span>
+      <h2>ls -la ./skills</h2>
+    </div>
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-buttons">
+          <span class="btn red"></span>
+          <span class="btn yellow"></span>
+          <span class="btn green"></span>
+        </div>
+        <span class="terminal-title">skills.sh</span>
+      </div>
+      <div class="terminal-body">
+        <div class="skill-list">
+          {{skills}}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects">
+    <div class="section-title">
+      <span class="cmd-prompt">$</span>
+      <h2>cat projects/*</h2>
+    </div>
+    <div class="project-grid">
+      {{projects}}
+    </div>
+  </section>
+
+  <section class="contact">
+    <div class="section-title">
+      <span class="cmd-prompt">$</span>
+      <h2>./connect.sh</h2>
+    </div>
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-buttons">
+          <span class="btn red"></span>
+          <span class="btn yellow"></span>
+          <span class="btn green"></span>
+        </div>
+        <span class="terminal-title">contact.sh</span>
+      </div>
+      <div class="terminal-body">
+        <div class="contact-list">
+          <a href="mailto:{{email}}" class="contact-item">
+            <span class="cmd">$ send-email</span>
+            <span class="output">{{email}}</span>
+          </a>
+          <a href="https://www.linkedin.com/in/{{linkedin}}" target="_blank" class="contact-item">
+            <span class="cmd">$ open-linkedin</span>
+            <span class="output">linkedin.com/in/{{linkedin}}</span>
+          </a>
+          <a href="https://github.com/{{github}}" target="_blank" class="contact-item">
+            <span class="cmd">$ view-github</span>
+            <span class="output">github.com/{{github}}</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><span class="cmd">$ echo</span> "&copy; 2025 {{name}} | Built with &lt;code&gt; and ☕"</p>
+  </div>
+</footer>
+
+</body>
+</html>
